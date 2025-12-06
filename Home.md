@@ -6,7 +6,7 @@ Eine KI erzeugte Sammlung von Processing Scripte für Kandinskys Punkt->Linie->F
 README – Generative Kunst mit Processing
 Eine Sammlung von sieben eigenständigen Processing-Skripten (Processing 4/5), die jeweils einen eigenen abstrakten Kunst-Stil erzeugen.
 Jedes Skript ist komplett in sich geschlossen, läuft sofort und erzeugt per Mausklick oder automatisch immer neue Variationen.
-1. eckige-polygone.pde
+1. [eckige-polygone.pde](eckige-polygone.pde)
 Mehrere unregelmäßige, eckige Polygone mit 3–12 Ecken
 Transparente, bunte Füllungen → schöne Überlagerungen
 Mausklick = neue Komposition
