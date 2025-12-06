@@ -10,7 +10,7 @@ Jedes Skript ist komplett in sich geschlossen, läuft sofort und erzeugt per Mau
 Mehrere unregelmäßige, eckige Polygone mit 3–12 Ecken
 Transparente, bunte Füllungen → schöne Überlagerungen
 Mausklick = neue Komposition
-2. bezier-blobs.pde
+2. [bezier-blobs.pde](bezier-blobs.pde)
 Geschlossene, weiche organische Formen aus Bezier-Kurven
 4–10 Segmente pro Blob, stark variierende Kontrollpunkte
 Perfekt für flüssige, amöboide Strukturen
