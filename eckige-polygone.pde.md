@@ -25,3 +25,35 @@ noFill(); stroke(…) aktivieren → nur bunte Umrisse
 blendMode(ADD) in setup() → Neon-Glow-Effekt auf dunklem Hintergrund
 
 Ein Klick, ein Kunstwerk – fertig. Viel Spaß!
+
+Formen in der Kunst:
+
+[Drucken mit Grundformen in Primärfarben. Eine studentische ...](https://www.pedocs.de/volltexte/2022/24805/pdf/Biehl_Schroeter_2022_Drucken_mit_Grundformen.pdf)
+
+[3.4 - Formale bildnerische Mittel](https://s4ae03d2af38a5827.jimcontent.com/download/version/1564402494/module/10002748321/name/Formale%20Mittel.pdf)
+
+[Linie und Form - www.e-rara.ch](https://www.e-rara.ch/download/pdf/26070661.pdf)
+
+Polygone in der Kunst:
+
+[Steinskulpturen als Polygone - Wolfgang Ritter](http://www.wolfgangritter.de/pdf/ritter_broschuere_steinskulpturen_als_polygone.pdf)
+
+[Ornament – Stern und Polygon - unterricht.kunstbrowser](http://unterricht.kunstbrowser.de/downloads/ornamentpolygon.pdf)
+
+[9. Allgemeine Polygone | Klinger](https://www.klinger.nrw/wp-content/uploads/2021/06/Elementargeometrie_Kapitel09_Allgemeine_Polygone.pdf)
+
+Unpräzision in der Kunst:
+
+[Kreativität – Einflussfaktoren auf den kreativen Output](https://epub.uni-regensburg.de/58769/1/Kreativitaet_Einflussfaktoren_Kohlenbecker_final_online.pdf)
+
+[Specific Objects – - Uni Kassel](https://www.uni-kassel.de/upress/online/frei/978-3-89958-083-9.volltext.frei.pdf)
+
+[Hans Blumenberg Schiffbruch mit Zuschauer. Paradigma einer ...](https://www.unifr.ch/orthodoxia/de/assets/public/Lehre/FS2022%20-%20Blumenberg/Blumenberg_Schiffbruch.pdf)
+
+Transparenz in der Kunst:
+
+[Opazität / Opazifizierung. Perspektiven auf Ästhetik, Epistemologie ...](https://www.ds.uzh.ch/apps/_files/uploads/agenda/1420.pdf)
+
+[zeigen und verbergen in bildern](https://archiv.ub.uni-heidelberg.de/artdok/9045/1/Baetschmann_Zeigen_und_Verbergen_in_Bildern_2010.pdf)
+
+[Konzept der Collage](https://edoc.ub.uni-muenchen.de/2372/1/Schaesberg_Petrus.pdf)
