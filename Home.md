@@ -24,7 +24,7 @@ Mausklick = neues Relief, Taste s = speichern
 Bunte Weiterentwicklung von Mack (Farbchromatik-Phase)
 Farbiges HSB-Spektrum, flimmernde Streifen, leuchtende Verläufe
 Mausklick = neue Farbkomposition
-5. organische-wurzel.pde
+5. [organische-wurzel.pde](organische-wurzel.pde)
 Eine einzige Linie wächst in Echtzeit aus einem Punkt
 Perlin-Noise-gesteuerte organische Verzweigungen
 Sieht aus wie Pflanzen, Neuronen, Flussdeltas oder Kalligrafie
