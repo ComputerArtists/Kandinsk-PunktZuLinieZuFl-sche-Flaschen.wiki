@@ -15,7 +15,9 @@ Wie ein Sonnenuntergang, der sich langsam von rechts unten über den Himmel nach
 ## Bedienung
 
 Start → sofort ein fertiges Farbfeld
+
 Mausklick → komplett neue Farbrichtung und Palette
+
 Taste s → speichert als PNG
 
 ## Schnelle Varianten
