@@ -14,13 +14,17 @@ Beruhigend und hypnotisch wie Zeitraffer einer wachsenden Ranke, oder wie ein le
 Bedienung
 
 Start → die Linie beginnt sofort zu wachsen
+
 Mausklick → sofort neue Wurzel an zufälliger Stelle
+
 Taste s → speichert das aktuelle Bild als PNG
 
 ## Schnelle Varianten
 
 len = 4 + noiseStrength = 0.7 → zarte, fast spinnwebenartige Fäden
+
 len = 18 + noiseStrength = 4 → wilde Tentakel oder Baumwurzeln
+
 background(245) + niedrige Alpha → feine Tuschezeichnung auf Papier
 
 Ein einziges Skript, eine einzige Linie, unendlich viele Geschichten. Einfach laufen lassen und staunen.
