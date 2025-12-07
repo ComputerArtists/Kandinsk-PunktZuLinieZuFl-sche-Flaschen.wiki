@@ -15,7 +15,7 @@ Geschlossene, weiche organische Formen aus Bezier-Kurven
 4–10 Segmente pro Blob, stark variierende Kontrollpunkte
 Perfekt für flüssige, amöboide Strukturen
 Mausklick = neue Komposition
-3. heinz-mack-mono.pde
+3. [heinz-mack-mono.pde](heinz-mack-mono.pde)
 Klassische Heinz-Mack-Strukturreliefs der ZERO-Zeit
 Schwarz-weiß-silbern, vibrierende parallele Streifen mit sinusförmigem Licht
 Leichte Wellen und Neigungen → kinetische Illusion
