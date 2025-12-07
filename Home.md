@@ -20,7 +20,7 @@ Klassische Heinz-Mack-Strukturreliefs der ZERO-Zeit
 Schwarz-weiß-silbern, vibrierende parallele Streifen mit sinusförmigem Licht
 Leichte Wellen und Neigungen → kinetische Illusion
 Mausklick = neues Relief, Taste s = speichern
-4. heinz-mack-farbig.pde
+4. [heinz-mack-farbig.pde](heinz-mack-farbig.pde)
 Bunte Weiterentwicklung von Mack (Farbchromatik-Phase)
 Farbiges HSB-Spektrum, flimmernde Streifen, leuchtende Verläufe
 Mausklick = neue Farbkomposition
