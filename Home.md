@@ -30,7 +30,7 @@ Perlin-Noise-gesteuerte organische Verzweigungen
 Sieht aus wie Pflanzen, Neuronen, Flussdeltas oder Kalligrafie
 Erreicht den Rand → neue Wurzel startet automatisch
 Mausklick = manuell neu starten
-6. farbentwicklung-rechts-links-unten-oben.pde
+6. [farbentwicklung-rechts-links-unten-oben.pde](farbentwicklung-rechts-links-unten-oben.pde)
 Präzises Farbfeld mit doppeltem gerichtetem Verlauf
 
 Horizontal: von rechts nach links
