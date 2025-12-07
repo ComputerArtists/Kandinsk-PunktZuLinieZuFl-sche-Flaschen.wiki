@@ -36,6 +36,24 @@ Blobs in der Kunst:
 
 Unscharfe Formen in der Kunst:
 
+[Die Unschärfe in der Fotografie - datenverarbeiter](http://datenverarbeiter.com/wp-content/uploads/2019/02/SW-127-Unscha%CC%88rfe.pdf)
+
+[Die Geschichte Der Unschärfe (Wolfgang Ullrich) | PDF - Scribd](https://de.scribd.com/document/267964641/Die-Geschichte-der-Unscha-rfe-Wolfgang-Ullrich)
+
+[BEWEGUNG IM BILD – - Kunststiftung DZ BANK](https://kunststiftungdzbank.de/wp-content/uploads/2023/07/2017_Bros_Bewegung-im-Bild.pdf)
+
 Surealismus:
 
+[Surrealismus - Kunst Realschule](https://www.kunst.realschule.bayern.de/fileadmin/user_upload/kunst_rs/1_Bildende_Kunst/Epochen/10/10_AH_Surrealismus.pdf)
+
+[Der Surrealismus](https://archiv.ub.uni-heidelberg.de/artdok/4029/1/Prange_Der_Surrealismus_2000.pdf)
+
+[Zeichnen/Malen: Vier Schritten zum Surrealismus](https://www.integrale-kunstpaedagogik.de/assets/ikp_malerei_surreal.pdf)
+
 Das Organische in der Kunst:
+
+[WACHSENDE FORMEN Organische Prozesse in der Kunst - art-in.de](https://www.art-in.de/ausstellung.php?id=7846)
+
+[Organische Formen | Natürliche Formen in der Kunst - Artsper](https://www.artsper.com/de/zeitgenossische-kunstler/emerging-artists/organische-formen)
+
+[Deutschlandfunk](https://www.deutschlandfunk.de/die-organische-form-100.html)https://www.deutschlandfunk.de  ›  die-organische-form-100.html
