@@ -34,11 +34,14 @@ Mausklick = manuell neu starten
 Präzises Farbfeld mit doppeltem gerichtetem Verlauf
 
 Horizontal: von rechts nach links
+
 Vertikal: von unten nach oben
+
 Weicher Perlin-Noise für Wolkenstruktur
+
 Ideal als abstrakter Hintergrund oder Farbstudie
 
-7. mondrian-kandinsky-bezier.pde
+7. [mondrian-kandinsky-bezier.pde](mondrian-kandinsky-bezier.pde)
 Hybrid aus Piet Mondrian und Wassily Kandinsky
 Das klassische Mondrian-Gitter besteht nicht mehr aus geraden Linien, sondern aus welligen Bezier-Kurven
 Innen: lebendige, organische Farbflächen mit Kreisen und gedrehten Rechtecken
