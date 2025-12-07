@@ -38,8 +38,32 @@ Heinz Mack:
 
 Zero:
 
+[Group Zero - Monoskop](https://monoskop.org/images/f/ff/Group_Zero_1964_1968.pdf)
+
+[In the aftermath of the Second World War, a group of young German ...](https://varenne.art/usr/library/documents/main/zero-catalogue.pdf)
+
+[HEINZ MACK - Sperone Westwater](https://www.speronewestwater.com/attachment/en/5f3befd5bd3ab441008b4568/DownloadableItem/5f988c7949a62c7b228b4567)
+
 Struktur in der Kunst:
+
+[Geometrie und Struktur in der Kunst Werner Bauers „Geometrie" und ...](https://archiv.ub.uni-heidelberg.de/artdok/5072/1/Dittmann_Geometrie_und_Struktur_in_der_Kunst_Werner_Bauers_1995.pdf)
+
+[Zeichentechniken.pdf](https://www.gym-wen.de/archiv/fileadmin/user_upload/Material/Fachmaterialien/Kunst/Zeichnung/Zeichentechniken.pdf)
+
+[Lehrerinformation Kunsterziehung (Grafische Strukturen)](https://www.schulportal-thueringen.de/tip/resources/medien/18240?dateiname=Kunst_Grafische_Strukturen_Lehrerinformation.pdf)
 
 Struktur bei Zero:
 
+[ZERO - Galerie Koch](https://www.galeriekoch.de/images/ZeroKat2015-(BED7B016-1256-1005-87D1-217160107158).pdf)
+
+[materialität und immaterialität - Universität zu Köln](https://kups.ub.uni-koeln.de/4863/1/SchmittDiss.pdf)
+
+[Dynamische Struktur – ZERO foundation](https://zerofoundation.de/dynamische-struktur-2/)
+
 Struktur bei Heinz Mack:
+
+[Liebe Kunstfreunde - galerie-am-dom-news.de](https://www.galerie-am-dom-news.de/wp-content/uploads/Katalog_HEINZ_MACK_Grafische_Arbeiten_2013.pdf)
+
+[HEINZ MACK RHYTHMUS LICHT UND FARBE](https://www.samuelis-baumgarte.com/fileadmin/Catalog/Heinz-Mack-Rhythmus-Licht-und-Farbe-in-2018_rev2/epaper/ausgabe.pdf)
+
+[Dynamische Struktur weiß - Digitale Sammlung - Städel Museum](https://sammlung.staedelmuseum.de/de/werk/dynamische-struktur-weiss)
